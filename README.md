@@ -1,5 +1,9 @@
 # <img src="assets/profile.png" width="650" alt="Elen Medem — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
 
+## Engineering Competency Overview
+
+[Explore Engineering Competencies](https://medem-system.github.io/Medem-system/) · [Download Engineering Overview — PDF](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf)
+
 I design how automated workflows share decisions across product interfaces, account controls and research tools. I define which component owns a decision, direct AI-assisted implementation and set the evidence required for release.
 
 The engineering inventory spans **21 functional areas**, from role-based workspaces and event processing to research, reporting and a separate knowledge-system demo.
