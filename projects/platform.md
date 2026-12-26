@@ -17,4 +17,4 @@ The product joined a role-based web workspace, event processing, account control
 | An 11-account isolated simulation | The candidate was exercised with one primary account and ten participant accounts. Production capacity was outside the exercise. |
 | 318 of 318 archived decisions reproduced | A repeat matched the saved release reference. Comparison against an earlier research reference matched 316 of the same 318 decisions. |
 
-[Download the product brief](platform-brief.pdf) · [Competency map](../competencies.md)
+[Download the product brief](https://cdn.jsdelivr.net/gh/Medem-system/Medem-system@v1.1/projects/platform-brief.pdf) · [Ecosystem infographic](../assets/ecosystem.png) · [Competency map](../competencies.md)

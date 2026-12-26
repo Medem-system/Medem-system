@@ -1,4 +1,4 @@
-# <img src="assets/profile.png" width="650" alt="Elen Medem — Intelligent Automation &amp; Workflow Architect. Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
+# <img src="assets/profile.png" width="650" alt="Elen Medem — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
 
 I design how automated workflows share decisions across product interfaces, account controls and research tools. I define which component owns a decision, direct AI-assisted implementation and set the evidence required for release.
 
@@ -7,10 +7,10 @@ The engineering inventory spans **21 functional areas**, from role-based workspa
 ## Featured projects
 
 **Multi-Account Intelligent Automation Platform**  
-An operator can initiate one action and see a different outcome for each account. My work covered the role-specific workspaces, the rules that carry forward during a handover, and the records that let an operator explain each outcome. An isolated exercise simulated **11 accounts**. [Product case](projects/platform.md) · [Two-page product brief (PDF)](projects/platform-brief.pdf)
+An operator can initiate one action and see a different outcome for each account. My work covered the role-specific workspaces, the rules that carry forward during a handover, and the records that let an operator explain each outcome. An isolated exercise simulated **11 accounts**. [Product case](projects/platform.md) · [Two-page product brief (PDF)](https://cdn.jsdelivr.net/gh/Medem-system/Medem-system@v1.1/projects/platform-brief.pdf)
 
 **Intelligent Knowledge Systems · RAG & AI Evaluation**  
-A local assistant for two fictional handbooks once quoted a genuine policy about a loan in answer to a question about a repair. The revised system checks whether the passage answers the requested question. It met the expected outcome on **28 of 30** development questions. [Project and demo](https://github.com/Medem-system/rag-knowledge-systems) · [Presentation](https://github.com/Medem-system/rag-knowledge-systems/blob/main/presentation/Intelligent-Knowledge-Systems.pdf)
+A local assistant for two fictional handbooks once quoted a genuine policy about a loan in answer to a question about a repair. The revised system checks whether the passage answers the requested question. It met the expected outcome on **28 of 30** development questions. [Project and demo](https://github.com/Medem-system/rag-knowledge-systems) · [Presentation](https://cdn.jsdelivr.net/gh/Medem-system/rag-knowledge-systems@v1.1/presentation/Intelligent-Knowledge-Systems.pdf)
 
 ## MEDEM — Intelligent Digital Ecosystem
 
