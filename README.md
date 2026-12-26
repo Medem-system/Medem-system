@@ -1,12 +1,8 @@
-![EM · Elen Medem](assets/profile.png)
+# <img src="assets/profile.png" width="650" alt="Elen Medem — Intelligent Automation &amp; Workflow Architect. Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
 
-# Technical Product & AI Automation Systems Specialist
-
-I design how digital products behave across user roles, financial controls and automated decisions. I set requirements, direct AI-assisted implementation and decide what evidence a change needs before release.
+I design how automated workflows share decisions across product interfaces, account controls and research tools. I define which component owns a decision, direct AI-assisted implementation and set the evidence required for release.
 
 The engineering inventory spans **21 functional areas**, from role-based workspaces and event processing to research, reporting and a separate knowledge-system demo.
-
-**Available for remote opportunities worldwide.**
 
 ## Featured projects
 
@@ -16,11 +12,17 @@ An operator can initiate one action and see a different outcome for each account
 **Intelligent Knowledge Systems · RAG & AI Evaluation**  
 A local assistant for two fictional handbooks once quoted a genuine policy about a loan in answer to a question about a repair. The revised system checks whether the passage answers the requested question. It met the expected outcome on **28 of 30** development questions. [Project and demo](https://github.com/Medem-system/rag-knowledge-systems) · [Presentation](https://github.com/Medem-system/rag-knowledge-systems/blob/main/presentation/Intelligent-Knowledge-Systems.pdf)
 
+## MEDEM — Intelligent Digital Ecosystem
+
+<p><img src="assets/ecosystem.png" width="510" alt="Twenty registered software services grouped by responsibility. Data Intelligence 4, Decision and Execution 2, Coordination and Communication 4, Research and Analytics 7, and Platform and Infrastructure 3. The wider audit covers 21 functional areas including the separate RAG project."></p>
+
+I set the product direction and divided responsibilities across services. For an account handover, I specified which financial obligations carry forward, what the operator can change and which record establishes the outcome. For research, I defined what evidence a comparison must use. Coding agents implemented scoped changes. I reviewed their interpretation and decided whether the evidence met the acceptance criteria.
+
 ## Where I contribute
 
-- **Technical Product & Business Analysis** — role-based journeys, financial workflows, reporting requirements and acceptance criteria.
-- **AI Systems & Automation** — event ownership, integration contracts, decision logic and review of AI-assisted implementation.
-- **QA, AI Evaluation & Reliability** — regression scenarios, reproducible comparisons, recovery behavior and grounded answers.
+- **Technical Product & Business Analysis** — define role-specific journeys and business rules for financial workflows. [Account handover](projects/platform.md)
+- **AI Systems & Automation** — assign decision ownership and coordinate work across components. [Systems design and AI-assisted engineering](competencies.md)
+- **Systems QA & Reliability** — define acceptance conditions and check decisions against a saved reference. [Validation examples](competencies.md)
 
 ## Technical Focus
 
@@ -28,3 +30,5 @@ A local assistant for two fictional handbooks once quoted a genuine policy about
 - **Knowledge systems** · Retrieval-augmented generation (RAG), LangGraph, vector search with FAISS and AI evaluation against cited sources.
 
 **AI-assisted engineering** is how I worked across this stack. I specified behavior, reviewed agent-produced changes and set acceptance criteria. Coding agents implemented changes and ran technical checks. [Competency map and evidence](competencies.md)
+
+© 2026 Elen Medem. Original portfolio materials. Third-party components retain their respective licences.
