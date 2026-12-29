@@ -1,42 +1,45 @@
 # <img src="assets/profile.png" width="650" alt="Elen Medem — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
 
-## Engineering Competency Overview
+# Elen Medem · Intelligent Automation & Workflow Architect
 
-[Explore Engineering Competencies](https://medem-system.github.io/Medem-system/) · [Download Engineering Overview — PDF](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf)
+**Product Architecture · AI Engineering Orchestration · Financial Systems · Quality Engineering**
 
-I design how automated workflows share decisions across product interfaces, account controls and research tools. I define which component owns a decision, direct AI-assisted implementation and set the evidence required for release.
+I design intelligent automation systems and digital products that transform complex business requirements into reliable, auditable and testable software solutions.
 
-The engineering inventory spans **21 functional areas**, from role-based workspaces and event processing to research, reporting and a separate knowledge-system demo.
+Combining over a decade of management and business operations experience with AI-assisted engineering, I lead product architecture, commercial logic, workflow design and evidence-based release validation.
+
+My portfolio spans financial automation, SaaS billing and licensing, and RAG knowledge systems.
+
+[Engineering Competency Overview](https://medem-system.github.io/Medem-system/) · [Four-page overview (PDF)](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf) · [Competency map](competencies.md)
 
 ## Featured projects
 
-**Multi-Account Intelligent Automation Platform**  
-An operator can initiate one action and see a different outcome for each account. My work covered the role-specific workspaces, the rules that carry forward during a handover, and the records that let an operator explain each outcome. An isolated exercise simulated **11 accounts**. [Product case](projects/platform.md) · [Two-page product brief (PDF)](https://cdn.jsdelivr.net/gh/Medem-system/Medem-system@v1.1/projects/platform-brief.pdf)
+### MEDEM Financial Automation
 
-**Intelligent Knowledge Systems · RAG & AI Evaluation**  
-A local assistant for two fictional handbooks once quoted a genuine policy about a loan in answer to a question about a repair. The revised system checks whether the passage answers the requested question. It met the expected outcome on **28 of 30** development questions. [Project and demo](https://github.com/Medem-system/rag-knowledge-systems) · [Presentation](https://cdn.jsdelivr.net/gh/Medem-system/rag-knowledge-systems@v1.1/presentation/Intelligent-Knowledge-Systems.pdf)
+I designed account handover and financial controls so an operator can trace a shared instruction to each account’s own outcome. An isolated simulation exercised 11 accounts. [Product decisions](projects/platform.md) · [Financial systems brief](projects/platform-brief.pdf)
 
-**MEDEM — Subscription & Licensing Engine · Portfolio Preview v0.2**
+### RAG Knowledge Systems
 
-A B2B SaaS billing sandbox with versioned offers, prorated upgrades and traceable seat licenses. The same 15 tests passed in both recorded runs. [Project, architecture and test evidence](https://github.com/Medem-system/subscription-licensing-engine) · [Portfolio card](https://medem-system.github.io/Medem-system/#subscription-licensing-engine)
+I defined when an answer needs evidence, when conflicting policies need a reviewer and when the assistant should abstain. It matched 28/30 expected development outcomes. All 23 emitted citations matched their expected source and text. [Architecture and evaluation](https://github.com/Medem-system/rag-knowledge-systems). Independent evaluation on unseen questions remains open.
 
-## MEDEM — Intelligent Digital Ecosystem
+### Subscription & Licensing Engine
 
-<p><img src="assets/ecosystem.png" width="510" alt="Twenty registered software services grouped by responsibility. Data Intelligence 4, Decision and Execution 2, Coordination and Communication 4, Research and Analytics 7, and Platform and Infrastructure 3. The wider audit covers 21 functional areas including the separate RAG project."></p>
+I set the commercial rules for versioned prices, prorated upgrades and seat access after payment. Portfolio Preview v0.2 passed 15 distinct automated tests against synthetic payment scenarios and pricing rules. [Portfolio Preview v0.2](https://github.com/Medem-system/subscription-licensing-engine/releases/tag/portfolio-preview-v0.2) · [Ledger and recovery evidence](https://github.com/Medem-system/subscription-licensing-engine/blob/main/evidence/README.md)
 
-I set the product direction and divided responsibilities across services. For an account handover, I specified which financial obligations carry forward, what the operator can change and which record establishes the outcome. For research, I defined what evidence a comparison must use. Coding agents implemented scoped changes. I reviewed their interpretation and decided whether the evidence met the acceptance criteria.
+## Professional Background & Business Leadership
 
-## Where I contribute
+I led a 50-person production department, allocated work, documented procedures and checked output quality. Across about ten years of client website and interface work, I translated business needs into user journeys. From 2018 to 2020 I built and operated Shopify stores, handling orders, payments, refunds and reconciliation.
 
-- **Technical Product & Business Analysis** — define role-specific journeys and business rules for financial workflows. [Account handover](projects/platform.md)
-- **AI Systems & Automation** — assign decision ownership and coordinate work across components. [Systems design and AI-assisted engineering](competencies.md)
-- **Systems QA & Reliability** — define acceptance conditions and check decisions against a saved reference. [Validation examples](competencies.md)
+## Professional directions
 
-## Technical Focus
+Intelligent Automation & Workflow Architecture · Product & Solution Architecture · Technical Product Management · SaaS Billing & Licensing · Financial Systems & Product Operations · Technical Business Analysis · Quality Engineering · AI Engineering Orchestration · RAG & LLM Evaluation
 
-- **Platform** · FinTech automation, event-driven architecture and systems QA. The Python ecosystem supported a FastAPI backend, REST API and WebSocket integrations, PostgreSQL and a JavaScript progressive web app (PWA).
-- **Knowledge systems** · Retrieval-augmented generation (RAG), LangGraph, vector search with FAISS and AI evaluation against cited sources.
+## Financial automation service inventory
 
-**AI-assisted engineering** is how I worked across this stack. I specified behavior, reviewed agent-produced changes and set acceptance criteria. Coding agents implemented changes and ran technical checks. [Competency map and evidence](competencies.md)
+![Financial automation inventory by service responsibility](assets/ecosystem.png)
+
+The recorded financial automation inventory contained 20 registered software services in five functional groups. A separate historical audit counted 21 functional areas across financial automation and RAG. Billing was outside its scope.
+
+*Human vision. AI execution. Verified results.*
 
 © 2026 Elen Medem. Original portfolio materials. Third-party components retain their respective licences.

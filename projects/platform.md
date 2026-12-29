@@ -1,4 +1,4 @@
-# Multi-Account Intelligent Automation Platform
+# MEDEM Financial Automation
 
 **Product engineering case · Elen Medem**
 
@@ -15,6 +15,8 @@ The product joined a role-based web workspace, event processing, account control
 | Two user roles exercised in an isolated browser workflow | The candidate was tested from both operator and participant perspectives. |
 | One manual action traced to two demonstration accounts | Each observed effect had a separate receipt. |
 | An 11-account isolated simulation | The candidate was exercised with one primary account and ten participant accounts. Production capacity was outside the exercise. |
+| Historical study of 637 distinct cases | Repeated variants retained their original case identities. |
+| 12 integration checks and 52 regression and release checks | One archived candidate run. |
 | 318 of 318 archived decisions reproduced | A repeat matched the saved release reference. Comparison against an earlier research reference matched 316 of the same 318 decisions. |
 
-[Download the product brief](https://cdn.jsdelivr.net/gh/Medem-system/Medem-system@v1.1/projects/platform-brief.pdf) · [Ecosystem infographic](../assets/ecosystem.png) · [Competency map](../competencies.md)
+[Download the product brief](platform-brief.pdf) · [Ecosystem infographic](../assets/ecosystem.png) · [Competency map](../competencies.md)

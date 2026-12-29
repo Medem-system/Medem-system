@@ -1,30 +1,31 @@
-# Elen Medem
-**Product systems, intelligent automation and quality engineering**
+# Elen Medem · Engineering Competency Map
 
-I define how an automation product should behave across operator interfaces, shared events and independently controlled accounts. My responsibilities include assigning decision ownership, specifying which state must survive a change, directing AI-assisted implementation and deciding what evidence a change needs before release.
+**Intelligent Automation & Workflow Architect**
 
-| Competency | Decision or work sample I can discuss |
+Product Architecture · AI Engineering Orchestration · Financial Systems · Quality Engineering
+
+| Competency | Decision, result and evidence |
 | --- | --- |
-| Product architecture and business analysis | I specified which component owns a decision and which consumers may act on it. I used that distinction to evaluate a proposed implementation that introduced a second source of truth. |
-| Digital product requirements | I helped define role-specific operator and participant journeys. In an account handover, I removed unnecessary manual steps and specified which historical records and obligations had to carry forward. |
-| Financial workflow design | I defined how reporting should preserve account identity and how existing restrictions should behave through a change. I can explain how to distinguish a requested action, a confirmed effect and an unresolved item. |
-| Event-driven automation and integration | I set source and timing requirements for an event consumer and reviewed discrepancies against what an operator could observe at the time. |
-| Systems QA and reliability | I turned operational counterexamples into acceptance conditions, challenged plausible diagnoses and required a recovery point for scoped changes. |
-| Research and reporting | I asked which observations were available at decision time, reviewed distinct-case counts, and distinguished reproducibility against a release baseline from agreement with an earlier research baseline. |
-| AI-assisted engineering | I set the intended behavior, reviewed agent-produced changes and evidence, and made scope and acceptance decisions. Coding agents implemented changes and ran technical checks. |
-| Knowledge systems and AI evaluation | I commissioned an independent documentation assistant with source attribution, abstention and measurable evaluation requirements. The prototype and recorded runs were produced with a coding agent. Owner evaluation on unseen questions is pending. |
+| Product & Solution Architecture | I specified which values an account handover obtains automatically, which obligations survive and which actions the incoming operator must approve. Operator and participant views were exercised in isolation. [Account handover](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) |
+| Intelligent Automation & Workflow Architecture | I assigned responsibility for a shared event and for each account’s response. An isolated simulation exercised 11 accounts. A separate two-account demonstration traced one action to a distinct receipt for each account. [Workflow evidence](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) |
+| SaaS Product Architecture, Monetization & Licensing | I defined the price and term a customer accepts, the proration rule for an upgrade and when paid capacity becomes available. Starter, Professional and Enterprise grant 3, 10 and 50 seats respectively. [Offer and entitlement lifecycle](https://github.com/Medem-system/subscription-licensing-engine/blob/main/design/architecture.md) |
+| Financial Systems & Transaction Integrity | I required one ledger effect per payment movement, even when confirmation arrives twice. The synthetic provider can capture a payment before the application records it. Recovery reconciled the €28.06 adjustment once. [Payment and recovery evidence](https://github.com/Medem-system/subscription-licensing-engine/blob/main/evidence/README.md) |
+| AI Engineering Orchestration | I set commercial policy, divided implementation into purchase and upgrade work, and reviewed financial records before accepting each slice. Codex implemented scoped changes and exercised failure paths. [Product and implementation responsibilities](https://github.com/Medem-system/subscription-licensing-engine) |
+| Quality Engineering & System Reliability | I required evidence for concurrent operations, process loss and migration of a populated database. The billing preview passed 15 distinct automated tests in each of two recorded runs on one machine. [Recorded test scope](https://github.com/Medem-system/subscription-licensing-engine/blob/main/evidence/README.md) |
+| Knowledge Architecture & LLM Evaluation | I specified when a handbook answer needs a citation, when conflicting passages require human review and when the system should abstain. A genuine loan citation in a repair answer exposed the need to check semantic relevance. [Development evaluation](https://github.com/Medem-system/rag-knowledge-systems/blob/main/docs/evaluation.md) |
+| Research, Data Analysis & Decision Support | I defined the comparison baseline and counted distinct historical cases. A study covered 637 cases. A separate replay matched 318/318 archived decisions and 316/318 earlier research references. [Historical comparison](https://github.com/Medem-system/Medem-system/blob/main/projects/platform-brief.pdf) |
+| Business Operations & Leadership | I organised work and quality control in a 50-person production department and reconciled orders, payments and refunds as a Shopify operator. That experience informed my requirement to trace accepted terms through to a ledger entry and a change in access. [Public work sample applying this experience](https://github.com/Medem-system/subscription-licensing-engine/blob/main/design/architecture.md) |
 
-## Choose a reading path
+## Professional Background & Business Leadership
 
-- **Technical Product & Business Analysis.** Look at account handover, role-specific journeys and the acceptance evidence for restrictions. [Product case](projects/platform.md)
-- **AI Systems & Automation.** Inspect the boundaries between a decision, the component that implements it and the person who reviews its effects. [Implementation and workflow](https://github.com/Medem-system/rag-knowledge-systems/blob/main/docs/architecture.md)
-- **QA, AI Evaluation & System Reliability.** Examine which reference and denominator establish each result. [Evidence and limitations](https://github.com/Medem-system/rag-knowledge-systems/blob/main/docs/evaluation.md)
+I bring over a decade of project management and business operations experience. I led a 50-person production department, allocated work, documented procedures and checked output quality. Across about ten years of client website and interface work, I translated business needs into user journeys. From 2018 to 2020 I built and operated Shopify stores, handling orders, payments, refunds and reconciliation. The billing preview uses synthetic payments.
 
-**Examples for discussion**
+## Professional focus
 
-- One operator action was traced to independently observed effects in two demonstration accounts.
-- A historical study contained 637 distinct cases. In a separate comparison, a repeated release reproduced 318 of 318 archived decisions and agreed with an earlier reference on 316 of 318.
-- A role-based browser exercise checked what different users could see and do in an isolated candidate.
-- A local knowledge-system demonstration exposed a genuine citation that answered the wrong question. It provides a concrete example for evaluating both attribution and relevance.
+My core expertise lies in product architecture, intelligent automation, technical business analysis and systems quality assurance.
 
-My closest role families are technical product and business analysis, automation systems, and systems QA. My experience with financial software concerns product behavior, controls and reconciliation. The portfolio distinguishes my requirements and acceptance work from implementation performed by AI coding agents.
+I design financial and business-critical systems with a focus on commercial logic, operational reliability, transaction integrity, access controls and reconciliation.
+
+My approach combines human-led product ownership and architectural decision-making with AI-assisted engineering, rigorous acceptance criteria and evidence-based release validation.
+
+I turn complex business requirements into structured, testable, auditable and recoverable software solutions.
