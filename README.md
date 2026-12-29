@@ -16,6 +16,10 @@ An operator can initiate one action and see a different outcome for each account
 **Intelligent Knowledge Systems · RAG & AI Evaluation**  
 A local assistant for two fictional handbooks once quoted a genuine policy about a loan in answer to a question about a repair. The revised system checks whether the passage answers the requested question. It met the expected outcome on **28 of 30** development questions. [Project and demo](https://github.com/Medem-system/rag-knowledge-systems) · [Presentation](https://cdn.jsdelivr.net/gh/Medem-system/rag-knowledge-systems@v1.1/presentation/Intelligent-Knowledge-Systems.pdf)
 
+**MEDEM — Subscription & Licensing Engine · Portfolio Preview v0.2**
+
+A B2B SaaS billing sandbox with versioned offers, prorated upgrades and traceable seat licenses. The same 15 tests passed in both recorded runs. [Project, architecture and test evidence](https://github.com/Medem-system/subscription-licensing-engine) · [Portfolio card](https://medem-system.github.io/Medem-system/#subscription-licensing-engine)
+
 ## MEDEM — Intelligent Digital Ecosystem
 
 <p><img src="assets/ecosystem.png" width="510" alt="Twenty registered software services grouped by responsibility. Data Intelligence 4, Decision and Execution 2, Coordination and Communication 4, Research and Analytics 7, and Platform and Infrastructure 3. The wider audit covers 21 functional areas including the separate RAG project."></p>
