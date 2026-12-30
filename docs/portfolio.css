@@ -21,7 +21,19 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04}
 .menu{font-weight:500;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.81rem;color:var(--muted)}
 .menu a{text-decoration:none}.menu a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:1.28fr 1fr;gap:4%;align-items:center;padding:clamp(38px,5vw,76px) 0 30px}
-.hero-art{display:block;width:min(100%,335px);height:auto;justify-self:center}
+/* The page colour shows through the photograph at its perimeter. */
+.hero-art{
+  display:block;
+  width:min(100%,335px);
+  height:auto;
+  justify-self:center;
+  --fade-sides:linear-gradient(to right,transparent,#0002 3%,#000b 11%,#000 23%,#000 81%,#000c 89%,#0002 98%,transparent);
+  --fade-ends:linear-gradient(to bottom,transparent,#0002 3%,#000b 11%,#000 20%,#000 82%,#000b 91%,#0002 98%,transparent);
+  -webkit-mask-image:var(--fade-sides),var(--fade-ends);
+  -webkit-mask-composite:source-in;
+  mask-image:var(--fade-sides),var(--fade-ends);
+  mask-composite:intersect;
+}
 .hero h1{font-size:clamp(44px,5.65vw,83px);letter-spacing:-.049em;line-height:1.01;margin:17px 0 18px}
 .hero .statement{font-size:clamp(16px,1.3vw,20px);color:var(--muted);max-width:49ch}
 .actions,.project-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
