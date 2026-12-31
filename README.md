@@ -34,6 +34,7 @@ I designed the approval workflow for my international job search. Across 803 ind
 
 - [Interactive Automation & Conversational Interfaces](articles/interactive-automation-telegram.md) — designing Telegram commands, menus and account-specific reporting as an interface to backend services.
 - [Intelligent Recruitment Operations & Knowledge Governance](articles/intelligent-recruitment-operations.md) — connecting evidence, context and human approval in a multilingual decision-support workflow.
+- [Professional Capabilities & Business Applications](articles/professional-capabilities/article-en.md) · [Русская версия](articles/professional-capabilities/article-ru.md) — practical business problems, the decisions I own and evidence across fourteen industries.
 
 ## Professional Background & Business Leadership
 
