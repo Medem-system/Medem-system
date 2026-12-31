@@ -69,3 +69,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;gap:10px 20p
 }
 
 @media(min-width:761px){.hero{padding-block:0}.hero>div{padding-block:24px}}
+
+.insight-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:15px; }
+.insight-grid article { background:#173b32; border:1px solid var(--line); border-top:2px solid #a48d5b; border-radius:3px; padding:clamp(18px,2vw,28px); }
+.insight-grid h3 { font:clamp(24px,2.1vw,32px)/1.12 var(--serif); }
+.insight-grid a { color:var(--text); text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:.16em; text-decoration-thickness:1px; }
+.insight-grid p { margin:12px 0 0; color:var(--muted); font-size:.92rem; }

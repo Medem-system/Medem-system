@@ -26,6 +26,11 @@ I defined when an answer needs evidence, when conflicting policies need a review
 
 I set the commercial rules for versioned prices, prorated upgrades and seat access after payment. Portfolio Preview v0.2 passed 15 distinct automated tests against synthetic payment scenarios and pricing rules. [Portfolio Preview v0.2](https://github.com/Medem-system/subscription-licensing-engine/releases/tag/portfolio-preview-v0.2) · [Ledger and recovery evidence](https://github.com/Medem-system/subscription-licensing-engine/blob/main/evidence/README.md)
 
+## Professional Architecture & Automation Insights
+
+- [Interactive Automation & Conversational Interfaces](articles/interactive-automation-telegram.md) — designing Telegram commands, menus and account-specific reporting as an interface to backend services.
+- [Intelligent Recruitment Operations & Knowledge Governance](articles/intelligent-recruitment-operations.md) — connecting evidence, context and human approval in a multilingual decision-support workflow.
+
 ## Professional Background & Business Leadership
 
 I led a 50-person production department, allocated work, documented procedures and checked output quality. Across about ten years of client website and interface work, I translated business needs into user journeys. From 2018 to 2020 I built and operated Shopify stores, handling orders, payments, refunds and reconciliation.
