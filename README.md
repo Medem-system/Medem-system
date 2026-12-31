@@ -10,7 +10,7 @@ Combining over a decade of management and business operations experience with AI
 
 My portfolio spans financial automation, SaaS billing and licensing, RAG knowledge systems, and recruitment operations.
 
-[Engineering Competency Overview](https://medem-system.github.io/Medem-system/) · [Four-page overview (PDF)](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf) · [Competency map](competencies.md)
+[Engineering Competency Overview](https://medem-system.github.io/Medem-system/) · [Five-page overview (PDF)](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf) · [11 professional competencies and their evidence](competencies.md)
 
 ## Featured projects
 
