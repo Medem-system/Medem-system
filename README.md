@@ -8,7 +8,7 @@ I design intelligent automation systems and digital products that transform comp
 
 Combining over a decade of management and business operations experience with AI-assisted engineering, I lead product architecture, commercial logic, workflow design and evidence-based release validation.
 
-My portfolio spans financial automation, SaaS billing and licensing, and RAG knowledge systems.
+My portfolio spans financial automation, SaaS billing and licensing, RAG knowledge systems, and recruitment operations.
 
 [Engineering Competency Overview](https://medem-system.github.io/Medem-system/) · [Four-page overview (PDF)](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf) · [Competency map](competencies.md)
 
@@ -25,6 +25,10 @@ I defined when an answer needs evidence, when conflicting policies need a review
 ### Subscription & Licensing Engine
 
 I set the commercial rules for versioned prices, prorated upgrades and seat access after payment. Portfolio Preview v0.2 passed 15 distinct automated tests against synthetic payment scenarios and pricing rules. [Portfolio Preview v0.2](https://github.com/Medem-system/subscription-licensing-engine/releases/tag/portfolio-preview-v0.2) · [Ledger and recovery evidence](https://github.com/Medem-system/subscription-licensing-engine/blob/main/evidence/README.md)
+
+### Intelligent Recruitment Operations
+
+I designed the approval workflow for my international job search. Across 803 indexed field records, 354 had a value approved for a specific use. The offline Python demo shows why evidence of operating a product can answer a lifecycle question, while a question about paying customers needs its own evidence. [Run the demo](https://github.com/Medem-system/intelligent-recruitment-operations#run-from-the-repository-root) · [Decision architecture](https://github.com/Medem-system/intelligent-recruitment-operations/blob/main/docs/architecture.md) · [Presentation (PDF)](https://github.com/Medem-system/intelligent-recruitment-operations/blob/main/presentation/Intelligent-Recruitment-Operations.pdf)
 
 ## Professional Architecture & Automation Insights
 
