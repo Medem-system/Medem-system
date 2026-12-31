@@ -135,6 +135,8 @@ Selected technical evidence may be presented during professional discussions und
 
 ---
 
+[Explore Project 04: offline demonstration, validation results and presentation](https://github.com/Medem-system/intelligent-recruitment-operations)
+
 [MEDEM — Engineering Portfolio](https://medem-system.github.io/Medem-system/)
 
 Intelligent Automation · Knowledge Governance · Decision Architecture · Business Process Transformation
