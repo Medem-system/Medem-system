@@ -129,7 +129,7 @@ The demonstrated implementation originates from a real individual recruitment wo
 
 The public case describes the architectural approach, professional competencies and documented operational scale.
 
-The underlying knowledge repository, internal decision policies, implementation details and confidential operational records remain private.
+The operational knowledge repository, internal decision policies and applicant records remain private. The public offline demonstration uses fictional questionnaires.
 
 Selected technical evidence may be presented during professional discussions under appropriate access and confidentiality controls.
 
