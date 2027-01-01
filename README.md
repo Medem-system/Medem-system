@@ -8,7 +8,7 @@ I design intelligent automation systems and digital products that transform comp
 
 Combining over a decade of management and business operations experience with AI-assisted engineering, I lead product architecture, commercial logic, workflow design and evidence-based release validation.
 
-My portfolio spans financial automation, SaaS billing and licensing, RAG knowledge systems, recruitment operations, and human-centered system visualization.
+My portfolio spans financial automation, SaaS billing and licensing, RAG knowledge systems, recruitment operations, human-centered system visualization, and quantitative research.
 
 [Engineering Competency Overview](https://medem-system.github.io/Medem-system/) · [Five-page overview (PDF)](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf) · [11 professional competencies and their evidence](competencies.md)
 
@@ -33,6 +33,10 @@ I designed the approval workflow for my international job search. Across 803 ind
 ### Human-Centered System Visualization
 
 Explore 50 component passports and 28 department handoffs. Follow Shield Keeper from an architectural record to an interactive role card and an animated checkpoint in *The Robot Chronicles*. [Interactive atlas](https://medem-system.github.io/medem-system-visualization/) · [GitHub repository](https://github.com/Medem-system/medem-system-visualization)
+
+### Quantitative Research & Evidence-Based Validation
+
+Within MEDEM Financial Automation, I turned selected literature concepts into testable hypotheses and compared outcomes across chronological periods. A separate study of 272 closed demo trades informed the decision to keep a proposed marker under observation. [Research case](https://github.com/Medem-system/financial-literature-validation) · [Article](https://github.com/Medem-system/financial-literature-validation/blob/main/articles/from-theory-to-evidence.md) · [Illustrated brief (EN/RU)](https://github.com/Medem-system/financial-literature-validation/blob/main/presentation/MEDEM-Research-EN-RU.pdf)
 
 ## Professional Architecture & Automation Insights
 
