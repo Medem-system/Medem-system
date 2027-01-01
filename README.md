@@ -1,4 +1,4 @@
-# <img src="assets/profile.png" width="650" alt="MEDEM — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
+# <img src="assets/profile.png" width="650" alt="MEDEM — Intelligent Automation &amp; Workflow Architect. Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
 
 # MEDEM · Intelligent Automation & Workflow Architect
 
