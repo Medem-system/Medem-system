@@ -2,7 +2,7 @@
 
 *Когда команда вправе повторно использовать готовый ответ?*
 
-Elen Medem · MEDEM Innovation Lab
+MEDEM · MEDEM Innovation Lab
 
 [English version](intelligent-recruitment-operations.md)
 

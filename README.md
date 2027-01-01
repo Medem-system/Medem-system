@@ -1,6 +1,6 @@
-# <img src="assets/profile.png" width="650" alt="Elen Medem — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
+# <img src="assets/profile.png" width="650" alt="MEDEM — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
 
-# Elen Medem · Intelligent Automation & Workflow Architect
+# MEDEM · Intelligent Automation & Workflow Architect
 
 **Product Architecture · AI Engineering Orchestration · Financial Systems · Quality Engineering**
 
@@ -8,7 +8,7 @@ I design intelligent automation systems and digital products that transform comp
 
 Combining over a decade of management and business operations experience with AI-assisted engineering, I lead product architecture, commercial logic, workflow design and evidence-based release validation.
 
-My portfolio spans financial automation, SaaS billing and licensing, RAG knowledge systems, and recruitment operations.
+My portfolio spans financial automation, SaaS billing and licensing, RAG knowledge systems, recruitment operations, and human-centered system visualization.
 
 [Engineering Competency Overview](https://medem-system.github.io/Medem-system/) · [Five-page overview (PDF)](https://medem-system.github.io/Medem-system/Engineering-Competency-Overview.pdf) · [11 professional competencies and their evidence](competencies.md)
 
@@ -29,6 +29,10 @@ I set the commercial rules for versioned prices, prorated upgrades and seat acce
 ### Intelligent Recruitment Operations
 
 I designed the approval workflow for my international job search. Across 803 indexed field records, 354 had a value approved for a specific use. The offline Python demo shows why evidence of operating a product can answer a lifecycle question, while a question about paying customers needs its own evidence. [Run the demo](https://github.com/Medem-system/intelligent-recruitment-operations#run-from-the-repository-root) · [Decision architecture](https://github.com/Medem-system/intelligent-recruitment-operations/blob/main/docs/architecture.md) · [Presentation (PDF)](https://github.com/Medem-system/intelligent-recruitment-operations/blob/main/presentation/Intelligent-Recruitment-Operations.pdf)
+
+### Human-Centered System Visualization
+
+Explore 50 component passports and 28 department handoffs. Follow Shield Keeper from an architectural record to an interactive role card and an animated checkpoint in *The Robot Chronicles*. [Interactive atlas](https://medem-system.github.io/medem-system-visualization/) · [GitHub repository](https://github.com/Medem-system/medem-system-visualization)
 
 ## Professional Architecture & Automation Insights
 
@@ -52,4 +56,4 @@ The recorded financial automation inventory contained 20 registered software ser
 
 *Human vision. AI execution. Verified results.*
 
-© 2026 Elen Medem. Original portfolio materials. Third-party components retain their respective licences.
+© 2026 MEDEM. Original portfolio materials. Third-party components retain their respective licences.

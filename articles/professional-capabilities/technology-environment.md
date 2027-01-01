@@ -1,5 +1,7 @@
 # Technology Environment & Practical Applications
 
+MEDEM links point to the public background overview. Detailed career documentation is retained privately.
+
 I set requirements, assign component responsibilities and accept the results. Coding agents implement scoped changes and run technical checks. The table shows how I use each tool or method. The public financial automation brief documents architecture and outcomes. My CV also records tools used in the broader environment, including Linux and Zsh.
 
 Project keys: P1 financial automation and operator interfaces · P2 handbook retrieval and evaluation · P3 SaaS billing preview · P4 recruitment knowledge governance. Shopify is previous commercial work.
@@ -58,7 +60,7 @@ Project keys: P1 financial automation and operator interfaces · P2 handbook ret
 | HTML | Document markup | Structures browser pages and an offline evidence reader. | financial operations / document assistance. [P1](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) · [P2](https://github.com/Medem-system/rag-knowledge-systems) | I define the information a user needs to understand and inspect a result. |
 | CSS | Presentation language | Controls layout and readability across web screen sizes. | financial operations. [P1](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) | I review the mobile journey and role-specific presentation. |
 | PWA | Web delivery approach | Provides an app-like mobile web interface for operators. | financial operations. [P1](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) | I specify and validate mobile web tasks and access boundaries. |
-| Shopify | Commerce platform | Runs storefronts, catalogue, checkout and payment workflows. | commercial e-commerce / professional history. [Map](https://github.com/Medem-system/Medem-system/blob/main/competencies.md) · [Profile](https://www.linkedin.com/in/jelena-fjodorova-04890b236/) | I created and operated the stores and handled real orders and returns. |
+| Shopify | Commerce platform | Runs storefronts, catalogue, checkout and payment workflows. | commercial e-commerce / professional history. [Map](https://github.com/Medem-system/Medem-system/blob/main/competencies.md) · [MEDEM](https://medem-system.github.io/Medem-system/#background) | I created and operated the stores and handled real orders and returns. |
 
 ## Quality methods and test tools
 
@@ -130,7 +132,7 @@ Project keys: P1 financial automation and operator interfaces · P2 handbook ret
 | HTML | Разметка организует страницы и автономное представление доказательств. Я определяю, что читателю нужно увидеть. | [P1](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) · [P2](https://github.com/Medem-system/rag-knowledge-systems) |
 | CSS | Язык оформления управляет компоновкой и читаемостью. Я проверяю представление ролевых экранов на мобильном устройстве. | [P1](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) |
 | PWA | Подход к мобильной доставке веб-интерфейса с поведением приложения. Я задаю сценарии и права оператора. | [P1](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) |
-| Shopify | Коммерческая платформа для витрин, каталога и оплаты. Я создавала магазины и работала с реальными заказами и возвратами. | [Map](https://github.com/Medem-system/Medem-system/blob/main/competencies.md) · [Profile](https://www.linkedin.com/in/jelena-fjodorova-04890b236/) |
+| Shopify | Коммерческая платформа для витрин, каталога и оплаты. Я создавала магазины и работала с реальными заказами и возвратами. | [Map](https://github.com/Medem-system/Medem-system/blob/main/competencies.md) · [MEDEM](https://medem-system.github.io/Medem-system/#background) |
 | pytest | Инструмент запускает повторяемые проверки. Я определяю ожидаемое коммерческое поведение и проверяю результаты. | [Recovery](https://github.com/Medem-system/subscription-licensing-engine/blob/portfolio-preview-v0.2/evidence/README.md) · [P2](https://github.com/Medem-system/rag-knowledge-systems) |
 | Playwright | Инструмент воспроизводит действия в браузере. Я задаю роль, сценарий и результат для проверки. | [P1](https://github.com/Medem-system/Medem-system/blob/main/projects/platform.md) |
 | Python unittest | Стандартный модуль запускает синтетические тесты Project 04. Я задаю границы разрешённых решений. | [P4](https://github.com/Medem-system/intelligent-recruitment-operations) · [Validation](https://github.com/Medem-system/intelligent-recruitment-operations/blob/main/evidence/validation-results.md) |

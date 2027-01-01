@@ -2,7 +2,7 @@
 
 *Какие рабочие задачи удобно решать в переписке с системой?*
 
-Elen Medem · MEDEM Innovation Lab
+MEDEM · MEDEM Innovation Lab
 
 [English version](interactive-automation-telegram.md)
 

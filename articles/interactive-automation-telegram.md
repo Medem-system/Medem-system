@@ -2,7 +2,7 @@
 
 *What belongs in a conversation with a business system?*
 
-Elen Medem · MEDEM Innovation Lab
+MEDEM · MEDEM Innovation Lab
 
 [Русская версия](interactive-automation-telegram.ru.md)
 

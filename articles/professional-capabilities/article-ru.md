@@ -2,7 +2,7 @@
 
 *От бизнес-задачи к интеллектуальным, надёжным и масштабируемым решениям*
 
-Elen Medem · MEDEM Innovation Lab
+MEDEM · MEDEM Innovation Lab
 
 [English version](article-en.md)
 
@@ -65,4 +65,4 @@ Elen Medem · MEDEM Innovation Lab
 
 <a id="contact"></a>
 
-[Профессиональный контакт](https://www.linkedin.com/in/jelena-fjodorova-04890b236/)
+[MEDEM](https://medem-system.github.io/Medem-system/#background)

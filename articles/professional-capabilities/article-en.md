@@ -2,7 +2,7 @@
 
 *From business challenges to intelligent, reliable and scalable solutions*
 
-Elen Medem · MEDEM Innovation Lab
+MEDEM · MEDEM Innovation Lab
 
 [Русская версия](article-ru.md)
 
@@ -65,4 +65,4 @@ Choose one recurring decision with a recognisable owner. Trace a representative 
 
 <a id="contact"></a>
 
-[Professional contact](https://www.linkedin.com/in/jelena-fjodorova-04890b236/)
+[MEDEM](https://medem-system.github.io/Medem-system/#background)

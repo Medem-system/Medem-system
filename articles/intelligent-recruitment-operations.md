@@ -2,7 +2,7 @@
 
 *When may a team reuse an answer?*
 
-Elen Medem · MEDEM Innovation Lab
+MEDEM · MEDEM Innovation Lab
 
 [Русская версия](intelligent-recruitment-operations.ru.md)
 
