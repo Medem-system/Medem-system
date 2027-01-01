@@ -1,4 +1,4 @@
-# Elen Medem · Engineering Competency Map
+# MEDEM · Engineering Competency Map
 
 **Intelligent Automation & Workflow Architect**
 

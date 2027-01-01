@@ -1,6 +1,6 @@
 # MEDEM Financial Automation
 
-**Product engineering case · Elen Medem**
+**Product engineering case · MEDEM**
 
 An operator needed to hand over an account without re-entering values the system could observe. The platform had to retain the account’s obligations and give different users the appropriate view of its history.
 

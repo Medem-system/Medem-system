@@ -2,7 +2,7 @@
 
 *Transforming fragmented operational data into structured, evidence-based decision support*
 
-**Elen Medem — Intelligent Automation & Workflow Architect**
+**MEDEM — Intelligent Automation & Workflow Architect**
 
 ## From Operational Complexity to Intelligent Workflow Architecture
 

@@ -2,7 +2,7 @@
 
 *Designing integrated Telegram ecosystems for intelligent business operations*
 
-**Elen Medem — Intelligent Automation & Workflow Architect**
+**MEDEM — Intelligent Automation & Workflow Architect**
 
 ## Beyond Traditional Messaging
 

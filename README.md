@@ -1,6 +1,6 @@
-# <img src="assets/profile.png" width="650" alt="Elen Medem — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
+# <img src="assets/profile.png" width="650" alt="MEDEM — Intelligent Automation &amp; Workflow Architect. Marbella, Spain · Remote Worldwide. Product Architecture · AI Systems · FinTech · Quality Engineering. ✦ Architecting intelligence. Engineering clarity. Designing the future.">
 
-# Elen Medem · Intelligent Automation & Workflow Architect
+# MEDEM · Intelligent Automation & Workflow Architect
 
 **Product Architecture · AI Engineering Orchestration · Financial Systems · Quality Engineering**
 
@@ -47,4 +47,4 @@ The recorded financial automation inventory contained 20 registered software ser
 
 *Human vision. AI execution. Verified results.*
 
-© 2026 Elen Medem. Original portfolio materials. Third-party components retain their respective licences.
+© 2026 MEDEM. Original portfolio materials. Third-party components retain their respective licences.
